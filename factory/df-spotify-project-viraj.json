@@ -1,0 +1,15 @@
+{
+	"name": "df-spotify-project-viraj",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "e22838b9-c2b4-46f8-b660-cd17927a3cbe",
+		"tenantId": "c7b00d7f-ad99-442a-b12f-c2c912044fdc"
+	}
+}
