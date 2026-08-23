@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "df-spotify-project-viraj"
+		},
+		"azure_sql_password": {
+			"value": ""
+		},
+		"azuredatalake_accountKey": {
+			"value": ""
+		},
+		"azure_sql_properties_typeProperties_server": {
+			"value": "spotifyprojectserverviraj.database.windows.net"
+		},
+		"azure_sql_properties_typeProperties_database": {
+			"value": "spotify"
+		},
+		"azure_sql_properties_typeProperties_userName": {
+			"value": "adminviraj"
+		},
+		"azuredatalake_properties_typeProperties_url": {
+			"value": "https://storagespotfiyviraj.dfs.core.windows.net/"
+		}
+	}
+}
